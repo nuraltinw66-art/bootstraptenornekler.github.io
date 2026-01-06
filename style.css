@@ -1,0 +1,35 @@
+.ickisim{
+    background-color: rgb(25, 26, 31);
+    width: 100%;
+    height: 1000vh;
+}
+
+.banner{
+    background-color: rgb(104, 79, 192);
+    height: 60px;
+    
+}
+.navbar-brand{
+    color: white;
+    
+}
+.sidebar{
+    background-color: rgb(25, 26, 31);
+    height: 2000px;
+    margin-top: -50px;
+    margin-left: -15px;
+}
+@media screen and (max-width:991px) {
+    .sidebar{
+     display: none;
+    }
+    
+}
+.ornekler a {
+    color: white;
+    text-decoration: none;
+}
+.ornekler a:hover{
+    background-color: rgb(104, 79, 192);
+    border-radius: 3px;
+}
